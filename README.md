@@ -15,6 +15,12 @@
 
 <br/>
 
+<!-- Add your project banner here -->
+
+</div>
+
+---
+
 ## 📖 Overview
 
 This project simulates the responsibilities of an **IT Support Specialist / Junior Systems Administrator** within a small enterprise environment of approximately **15–20 employees**. 
