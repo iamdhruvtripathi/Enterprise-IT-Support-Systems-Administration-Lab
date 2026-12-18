@@ -13,13 +13,7 @@
   <img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Azure"/>
 </p>
 
-<br/>
-
-<!-- Add your project banner here -->
-
 </div>
-
----
 
 ## 📖 Overview
 
@@ -42,9 +36,6 @@ The lab focuses on building, managing, and maintaining virtual enterprise infras
 - [🎯 Project Objectives](#-project-objectives)
 - [🖥️ Environment & Technologies](#️-environment--technologies)
 - [📚 Lab Modules](#-lab-modules)
-- [📁 Repository Structure](#-repository-structure)
-- [📸 Documentation & Evidence](#-documentation--evidence)
-- [🏁 Project Goals](#-project-goals)
 
 ---
 
@@ -78,72 +69,4 @@ The lab focuses on building, managing, and maintaining virtual enterprise infras
 ## 📚 Lab Modules
 
 ### Module 01 — Virtual Infrastructure Setup
-Build and prepare the virtual environment, configure virtual machines, establish network connectivity, and practice snapshot management.
-- **Topics:** Proxmox VE, Virtual Machines, Virtual Networking, IP Addressing, Snapshots
-
-### Module 02 — Active Directory & User Management
-Manage enterprise identities, employee accounts, organizational units, security groups, permissions, and Group Policy.
-- **Topics:** Active Directory, AD DS, OUs, Security Groups, GPOs
-
-### Module 03 — Windows Desktop Support
-Investigate and troubleshoot common Windows operating system, application, performance, and user profile issues.
-- **Topics:** Windows Administration, Event Viewer, Services, Windows Update
-
-### Module 04 — Hardware & Peripheral Troubleshooting
-Identify hardware components and practice diagnosing common workstation, storage, printer, and peripheral issues.
-- **Topics:** Hardware Fundamentals, Printers, Storage, USB Devices
-
-### Module 05 — Networking & Connectivity
-Configure and troubleshoot network services, IP addressing, DNS, DHCP, shared folders, and connectivity.
-- **Topics:** TCP/IP, DNS, DHCP, Subnetting, Network Troubleshooting
-
-### Module 06 — PowerShell & Automation
-Use PowerShell to retrieve system information, manage accounts, automate repetitive tasks, and generate administrative reports.
-- **Topics:** PowerShell, Active Directory Automation, System Administration
-
-### Module 07 — Remote Support & Security Fundamentals
-Explore remote assistance, endpoint security, account protection, encryption, backups, and basic security practices.
-- **Topics:** Remote Desktop, Quick Assist, MFA, BitLocker, Least Privilege
-
-### Module 08 — Azure & Microsoft 365 Fundamentals
-Explore cloud identity management, Microsoft 365 administration, licensing, permissions, and basic Azure resources.
-- **Topics:** Microsoft Entra ID, Azure, Microsoft 365, SharePoint, Teams
-
----
-
-## 📁 Repository Structure
-
-```text
-Enterprise-IT-Support-Systems-Administration-Lab/
-│
-├── README.md
-├── Module-01-Virtual-Infrastructure/
-│   ├── README.md
-│   ├── Documentation/
-│   ├── Screenshots/
-│   └── Notes/
-└── Scripts/
-```
-
-> *Additional module directories and documentation will be added as the project progresses.*
-
----
-
-## 📸 Documentation & Evidence
-
-Each module will include practical documentation and supporting evidence, such as:
-
-- Configuration screenshots
-- Lab walkthroughs and summaries
-- Troubleshooting scenarios and resolutions
-- PowerShell scripts and administrative commands
-- Network configurations and diagrams
-- Lessons learned and technical notes
-
----
-
-## 🏁 Project Goals
-
-By completing this project, I aim to demonstrate practical knowledge of enterprise IT support and systems administration through a functional virtual environment, hands-on troubleshooting exercises, and documented administrative tasks.
-
-> **Priority:** Complete this project first.
+Set up and configure a virtual IT environment by managing virtual machines, allocating system resources, configuring network settings, and testing connectivity. Ensure the environment is functional, organized, and ready for future enterprise IT labs.
