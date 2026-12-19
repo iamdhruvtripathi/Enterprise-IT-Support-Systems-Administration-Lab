@@ -70,3 +70,5 @@ The lab focuses on building, managing, and maintaining virtual enterprise infras
 
 ### Module 01 — Virtual Infrastructure Setup
 Set up and configure a virtual IT environment by managing virtual machines, allocating system resources, configuring network settings, and testing connectivity. Ensure the environment is functional, organized, and ready for future enterprise IT labs.
+
+> **Note:** The core virtualization and base VM infrastructure for this module (Proxmox VE, Windows Server 2022 DC, Windows 11 client, Ubuntu Linux, and isolated `vmbr1` networking) is already built and documented in my **[Active-Directory-Homelab](https://github.com/iamdhruvtripathi/Active-Directory-Homelab)** repository. Rather than rebuilding the hypervisor from scratch, this project leverages that existing base environment and focuses on snapshot management, resource allocation documentation, and day-to-day IT support and administration workflows
