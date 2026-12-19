@@ -17,7 +17,7 @@
 
 ## 📖 Overview
 
-This project simulates the responsibilities of an IT Support Specialist / Junior Systems Administrator within a small enterprise environment of approximately 10 employees**. 
+This project simulates the responsibilities of an IT Support Specialist / Junior Systems Administrator within a small enterprise environment of approximately 10 employees. 
 
 The lab focuses on building, managing, and maintaining virtual enterprise infrastructure while practicing everyday IT administration tasks, including employee account management, Windows troubleshooting, networking, permissions, hardware support, and basic cloud administration. Through hands-on scenarios and practical documentation, the goal is to develop technical skills commonly used in entry-level IT support and systems administration roles.
 
